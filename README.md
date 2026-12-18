@@ -8,7 +8,7 @@ A simple and universal tool for managing and activating DLCs in **Victoria 3**. 
 ## 🔗 Latest Release
 
 - **💾 Version 5.0.0.5** – *Tool files & folders*
-- 👉 [Download the Latest Release](#)
+- 👉 [Download the Latest Release](https://github.com/Victoria3-DLCUnlocker/.github/releases)
 
 ---
 
